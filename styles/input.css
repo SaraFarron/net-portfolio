@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@plugin "./vendor/daisyui.mjs" {
+  themes: light --default, dark --prefersdark;
+  include: navbar, button, card, badge, link, footer;
+}
+
+@source "../*.html";
+
+/* Show only the active language. The lang attribute is set before first paint. */
+html[lang="en"] [lang="ru"],
+html[lang="ru"] [lang="en"] {
+  display: none;
+}
+
+/* Show the icon for the theme the button switches to. */
+html:not([data-theme="dark"]) .icon-sun,
+html[data-theme="dark"] .icon-moon {
+  display: none;
+}

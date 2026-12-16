@@ -1,0 +1,15 @@
+# Deployed by SaraFarron/entrypoint. The app listens on 3000, matching its Caddy label.
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    labels:
+      # APP_HOST (<name>.DOMAIN) is set by deploy.sh.
+      caddy: ${APP_HOST}
+      caddy.reverse_proxy: "{{upstreams 3000}}"
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Nikita, Senior Python Developer and AI Engineer with 6 years of experience in Python, Django, FastAPI, PostgreSQL, and AI/RAG features.">
+    <title>Nikita · Senior Python Developer · AI Engineer</title>
+    <link rel="stylesheet" href="css/app.css">
+    <script>
+      // Runs before first paint. Picks the saved or browser language and theme, so the page never flashes the wrong one.
+      (function () {
+        var root = document.documentElement;
+        var lang = localStorage.getItem("lang");
+        if (!lang) {
+          lang = "en";
+          var langs = navigator.languages || [navigator.language];
+          for (var i = 0; i < langs.length; i++) {
+            var code = langs[i].slice(0, 2).toLowerCase();
+            if (code === "en" || code === "ru") {
+              lang = code;
+              break;
+            }
+          }
+        }
+        root.lang = lang;
+        root.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      })();
+    </script>
+  </head>
+  <body class="bg-base-200 text-base-content antialiased">
+    <header class="navbar sticky top-0 z-10 bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <a lang="ru" href="#top" class="btn btn-ghost text-lg font-semibold">Никита</a>
+        <a lang="en" href="#top" class="btn btn-ghost text-lg font-semibold">Nikita</a>
+      </div>
+      <nav class="navbar-center hidden gap-1 md:flex">
+        <a lang="en" href="#projects" class="btn btn-ghost text-lg">Projects</a>
+        <a lang="ru" href="#projects" class="btn btn-ghost text-lg">Проекты</a>
+        <a lang="en" href="#skills" class="btn btn-ghost text-lg">Skills</a>
+        <a lang="ru" href="#skills" class="btn btn-ghost text-lg">Навыки</a>
+        <a lang="en" href="#contact" class="btn btn-ghost text-lg">Contact</a>
+        <a lang="ru" href="#contact" class="btn btn-ghost text-lg">Контакты</a>
+      </nav>
+      <div class="navbar-end gap-1">
+        <button id="lang-toggle" type="button" class="btn btn-ghost btn-sm">
+          <span lang="en" aria-hidden="true">RU</span>
+          <span lang="ru" aria-hidden="true">EN</span>
+          <span class="sr-only" lang="en">Switch language to Russian</span>
+          <span class="sr-only" lang="ru">Переключить язык на английский</span>
+        </button>
+        <button id="theme-toggle" type="button" class="btn btn-ghost btn-square btn-sm">
+          <svg class="icon-moon size-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+          </svg>
+          <svg class="icon-sun size-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+          </svg>
+          <span class="sr-only" lang="en">Switch color theme</span>
+          <span class="sr-only" lang="ru">Переключить цветовую тему</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="mx-auto max-w-4xl space-y-10 p-6 md:py-12">
+      <section class="card bg-base-100 shadow">
+        <div class="card-body">
+          <h1 lang="en" class="text-4xl font-bold">Nikita</h1>
+          <h1 lang="ru" class="text-4xl font-bold">Никита</h1>
+          <p lang="en" class="text-xl">Senior Python Developer & AI Engineer</p>
+          <p lang="ru" class="text-xl">Senior Python Разработчик и ИИ Инженер</p>
+          <p lang="en" class="max-w-2xl">
+            Software Developer with 6 years of experience.
+            Building anything from simple bots to scalable distributed systems & AI integrations.
+          </p>
+          <ul lang="en" class="list-disc space-y-2 pl-5">
+            <li>Business process automation</li>
+            <li>Custom software & internal tools</li>
+            <li>Third party integrations & API development</li>
+            <li>E-commerce and marketplace automation</li>
+            <li>AI-powered applications, agents & chatbots</li>
+            <li>Database and architecture design, migration & optimization</li>
+            <li>Performance and reliability systems</li>
+          </ul>
+          <p lang="ru" class="max-w-2xl">
+            Разработчик с 6-летним опытом.
+            Создаю всё от простых ботов до масштабируемых распределённых систем и интеграций с ИИ.
+          </p>
+          <ul lang="ru" class="list-disc space-y-2 pl-5">
+            <li>Автоматизация бизнесс-процессов</li>
+            <li>Разработка индивидуальных систем и внутренних инструментов</li>
+            <li>Интеграция сторонних сервисов и разработка API</li>
+            <li>Автоматизация на маркетплейсах</li>
+            <li>Разработка приложений с ИИ, агентов и чат-ботов</li>
+            <li>Проектирование архитектуры и баз данных, миграция и оптимизация</li>
+            <li>Повышение производительности и отказоустойчивости систем</li>
+          </ul>
+          <div class="card-actions mt-2">
+            <a lang="en" href="mailto:syulinnikita@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+            <a lang="ru" href="mailto:syulinnikita@gmail.com"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Почта"></a>
+            <a href="https://www.linkedin.com/in/siulin-nikita/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+            <a href="https://github.com/SaraFarron" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+            <a href="https://t.me/snikdev" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"></a>
+            <a href="https://wa.me/995591201498?s=t" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp"></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="space-y-4">
+        <h2 lang="en" class="text-2xl font-semibold">Technologies I work with</h2>
+        <h2 lang="ru" class="text-2xl font-semibold">Технологии, которые я использую</h2>
+        <div class="grid gap-4 md:grid-cols-2">
+          <div class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 lang="en" class="card-title">Languages &amp; AI</h3>
+              <h3 lang="ru" class="card-title">Языки и AI</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge badge-primary">Python</span>
+                <span class="badge badge-outline">Go</span>
+                <span class="badge badge-outline">JavaScript</span>
+                <span class="badge badge-primary">Claude</span>
+                <span class="badge badge-outline">Codex</span>
+                <span class="badge badge-outline">RAG</span>
+                <span class="badge badge-outline">LangChain</span>
+                <span class="badge badge-outline">Embeddings</span>
+                <span class="badge badge-outline">LLM API</span>
+                <span class="badge badge-outline">MCP</span>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 lang="en" class="card-title">Frameworks</h3>
+              <h3 lang="ru" class="card-title">Фреймворки</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge badge-primary">Django</span>
+                <span class="badge badge-outline">DRF</span>
+                <span class="badge badge-primary">FastAPI</span>
+                <span class="badge badge-outline">SQLAlchemy</span>
+                <span class="badge badge-outline">Alembic</span>
+                <span class="badge badge-outline">Pydantic</span>
+                <span class="badge badge-outline">asyncio</span>
+                <span class="badge badge-outline">aiohttp</span>
+                <span class="badge badge-outline">httpx</span>
+                <span class="badge badge-outline">pandas</span>
+                <span class="badge badge-outline">Plotly</span>
+                <span class="badge badge-outline">pytest</span>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 lang="en" class="card-title">Data &amp; messaging</h3>
+              <h3 lang="ru" class="card-title">Данные и очереди</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge badge-primary">PostgreSQL</span>
+                <span class="badge badge-outline">pgvector</span>
+                <span class="badge badge-primary">ClickHouse</span>
+                <span class="badge badge-outline">MySQL</span>
+                <span class="badge badge-primary">Redis</span>
+                <span class="badge badge-outline">Celery</span>
+                <span class="badge badge-outline">Celery Beat</span>
+                <span class="badge badge-outline">RabbitMQ</span>
+                <span class="badge badge-primary">Kafka</span>
+                <span class="badge badge-outline">S3</span>
+              </div>
+            </div>
+          </div>
+          <div class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 lang="en" class="card-title">Infrastructure</h3>
+              <h3 lang="ru" class="card-title">Инфраструктура</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge badge-outline">REST API</span>
+                <span class="badge badge-outline">GraphQL</span>
+                <span class="badge badge-outline">Docker </span>
+                <span class="badge badge-outline">Docker Compose</span>
+                <span class="badge badge-outline">Kubernetes</span>
+                <span class="badge badge-outline">Nginx</span>
+                <span class="badge badge-outline">Caddy</span>
+                <span class="badge badge-outline">Linux</span>
+                <span class="badge badge-outline">Sentry</span>
+                <span class="badge badge-outline">Grafana</span>
+                <span class="badge badge-outline">CI/CD</span>
+                <span class="badge badge-outline">Git</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="space-y-4">
+        <h2 lang="en" class="text-2xl font-semibold">Projects</h2>
+        <h2 lang="ru" class="text-2xl font-semibold">Проекты</h2>
+        <div class="grid gap-4 md:grid-cols-2">
+          <div lang="en" class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">AI copilot for documents</h3>
+              <p>RAG assistant that replaced constant searching through ~25k+ documents. Pipeline included hybrid search and reranking with median answer time 2.5–3.5 s.</p>
+            </div>
+          </div>
+          <div lang="ru" class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">AI-ассистент по документации</h3>
+              <p>RAG ассистент, который заменил пользователям поиск по ~25 тыс. документов. Система включала гибридный поиск и реранкинг, медианная задержка ответа 2,5–3,5 с.</p>
+            </div>
+          </div>
+          <div lang="en" class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">Marketplace bidder for sellers</h3>
+              <p>Automatic promotion campaign service that keeps your products in top search results. System supports sellers with thousands of products. Works on PostgreSQL, ClickHouse while ingesting 4–6 billion events per day.</p>
+            </div>
+          </div>
+          <div lang="ru" class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">Биддер для продавцов на маркетплейсах</h3>
+              <p>Автоматическое ведение рекламных кампаний, которые держат ваши товары в топе поисковой выдачи. Система поддерживает продавцов с тысячами товаров. Работает на PostgreSQL, ClickHouse с обработкой 4–6 млрд событий в сутки.</p>
+            </div>
+          </div>
+          <div lang="en" class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">Marketplace repricer for sellers</h3>
+              <p>Automatic repricing with price strategies, schedule, sales partisipation and competitors analysis. System handled hundreds of thousands of unique SKU's while syncing marketplace prices in real time.</p>
+            </div>
+          </div>
+          <div lang="ru" class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">Репрайсер для продавцов на маркетплейсах</h3>
+              <p>Автоматическое изменение цен по стратегиям, расприсанию, участие в распродажах и аналитика конкурентов. Система работала сотни тысяч уникальных артикулов, синхронизируя цены с маркетплейса в реальном времени.</p>
+            </div>
+          </div>
+          <div lang="en" class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">Distributed web data extraction</h3>
+              <p>Async extraction framework that replaced per-project networking, retry, and export code; 8 parsers migrated, and new parser setup dropped from 1–2 weeks to 2–3 days. Control plane across multiple nodes with duplicate-start protection.</p>
+            </div>
+          </div>
+          <div lang="ru" class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">Распределённый парсинг</h3>
+              <p>Асинхронный парсинг фреймворк, стандартизировавший разработку парсера для каждого проекта: перенесено 8 парсеров, разработка нового парсера сократилась с 1–2 недель до 2–3 дней. Панель управления на нескольких нодах с идемпотентным запуском.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section lang="en" class="card bg-base-100 shadow">
+        <div class="card-body">
+          <h2 class="card-title">Education</h2>
+          <p>Bachelor, Radiophysics · Siberian Federal University · September 2018 – July 2022</p>
+        </div>
+      </section>
+      <section lang="ru" class="card bg-base-100 shadow">
+        <div class="card-body">
+          <h2 class="card-title">Образование</h2>
+          <p>Бакалавр, радиофизика · Сибирский федеральный университет · сентябрь 2018 – июль 2022</p>
+        </div>
+      </section>
+
+      <section id="contact" class="space-y-4">
+        <div lang="en" class="card bg-base-100 shadow">
+          <div class="card-body">
+            <h2 class="card-title">Contact</h2>
+            <p>Open to new roles, B2B contracts and freelance projects. Remote work preferred.</p>
+            <ul class="space-y-2">
+              <li>Email: <a href="mailto:syulinnikita@gmail.com" class="link link-hover">syulinnikita@gmail.com</a></li>
+              <li>Phone: <a href="tel:+995591201498" class="link link-hover">+995 591 201 498</a></li>
+              <li>LinkedIn: <a href="https://www.linkedin.com/in/siulin-nikita/" class="link link-hover" target="_blank" rel="noopener">linkedin.com/in/siulin-nikita</a></li>
+              <li>GitHub: <a href="https://github.com/SaraFarron" class="link link-hover" target="_blank" rel="noopener">github.com/SaraFarron</a></li>
+            </ul>
+          </div>
+        </div>
+        <div lang="ru" class="card bg-base-100 shadow">
+          <div class="card-body">
+            <h2 class="card-title">Контакты</h2>
+            <p>Открыт к новым пректам, B2B и фриланс-проектам. Предпочитаю удалённую работу.</p>
+            <ul class="space-y-2">
+              <li>Почта: <a href="mailto:syulinnikita@gmail.com" class="link link-hover">syulinnikita@gmail.com</a></li>
+              <li>Телефон: <a href="tel:+995591201498" class="link link-hover">+995 591 201 498</a></li>
+              <li>LinkedIn: <a href="https://www.linkedin.com/in/siulin-nikita/" class="link link-hover" target="_blank" rel="noopener">linkedin.com/in/siulin-nikita</a></li>
+              <li>GitHub: <a href="https://github.com/SaraFarron" class="link link-hover" target="_blank" rel="noopener">github.com/SaraFarron</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      // Toggles only change the attributes that the CSS reads, so nothing re-renders.
+      (function () {
+        var root = document.documentElement;
+        document.getElementById("lang-toggle").addEventListener("click", function () {
+          var next = root.lang === "ru" ? "en" : "ru";
+          localStorage.setItem("lang", next);
+          root.lang = next;
+        });
+        document.getElementById("theme-toggle").addEventListener("click", function () {
+          var next = root.dataset.theme === "dark" ? "light" : "dark";
+          localStorage.setItem("theme", next);
+          root.dataset.theme = next;
+        });
+      })();
+    </script>
+  </body>
+</html>
